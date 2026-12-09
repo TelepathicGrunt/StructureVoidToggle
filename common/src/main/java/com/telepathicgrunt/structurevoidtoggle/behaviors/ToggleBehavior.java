@@ -275,7 +275,7 @@ public class ToggleBehavior {
 							int red = 255;
 							int green = 255;
 							int blue = 255;
-							int alpha = 255;
+							int alpha = 254;
 							if (flag1) {
 								green = 190;
 								blue = 190;
